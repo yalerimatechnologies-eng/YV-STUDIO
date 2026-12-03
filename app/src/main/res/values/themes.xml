@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.YV.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/yv_navy</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.YV</item>
+    </style>
+    <style name="Theme.YV" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/yv_navy</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
